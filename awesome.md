@@ -76,7 +76,7 @@ Practice with real questions, not generic lists. The best prep combines question
 - [QuantNet: Quant Interview Questions](https://quantnet.com/resources/quant-interview-questions/) - for quantitative and systematic fund interviews
 - [Heard on the Street (Mark Joshi)](https://www.markjoshi.com/heardOnTheStreet/) - classic quant interview question book, free excerpts
 - [Green Book: Quant Interview Questions](https://www.amazon.com/Practical-Guide-Quantitative-Finance-Interviews/dp/1438236662) - Xinfeng Zhou's comprehensive quant prep
-- For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+- For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).
 - [ASimpleModel: HF Case Study Examples](https://www.asimplemodel.com/reference/hedge-fund-case-studies) - free downloadable case frameworks
 - [10X EBITDA: Stock Pitch Template](https://www.10xebitda.com/stock-pitch-template/) - clean pitch structure used at multi-billion funds
 
@@ -277,7 +277,7 @@ Case studies are the closest simulation to real buy-side work. Practice building
 - [Columbia Business School: Applied Value Investing](https://www8.gsb.columbia.edu/valueinvesting/resources/applied) - student investment theses and case analyses
 - [Ivey Business School: Case Library](https://www.iveycases.com/CaseMatching.aspx) - general business cases adaptable to investment analysis
 - [Harvard Business School Case Studies](https://www.hbs.edu/case-studies) - finance and strategy cases
-- For a structured system for approaching hedge fund case studies, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+- For a structured system for approaching hedge fund case studies, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).
 
 
 ## Career Strategy and Networking
@@ -312,4 +312,4 @@ Understanding the regulatory environment shows maturity. Interviewers notice whe
 
 This list is maintained as a living resource. If something here helped you land a role, I would genuinely like to hear about it.
 
-For a comprehensive guide to acing your hedge fund interviews, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a comprehensive guide to acing your hedge fund interviews, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).

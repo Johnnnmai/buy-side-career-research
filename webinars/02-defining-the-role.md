@@ -66,4 +66,4 @@ Based on cross-referencing interview reports with job description requirements, 
 
 - Full dataset methodology available on request
 - Role classification framework adapted from Institutional Investor annual survey categories
-- For pitch preparation and role-specific interview strategies, see [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf)
+- For pitch preparation and role-specific interview strategies, see [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M)

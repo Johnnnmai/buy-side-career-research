@@ -148,4 +148,4 @@ Connect it to the specific fund. Why this fund's strategy? Why this PM? What abo
 Be honest about compensation but do not lead with it. Everyone knows hedge fund compensation is attractive. Pretending money does not matter is dishonest. But leading with compensation signals misaligned priorities. The right framing is that compensation is a reflection of the value you create, and you are confident in your ability to create value as an investor.
 
 
-For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).

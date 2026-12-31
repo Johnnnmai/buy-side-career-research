@@ -153,4 +153,4 @@ Do not panic if the balance sheet does not balance. In a timed test, a small imb
 Narrate your thought process. If you are presenting your model live, walk the interviewer through your thought process as you build it. "I am projecting revenue by breaking it into existing store sales and new store contribution because same-store sales growth is the most important driver for this business." This demonstrates understanding even if your model has minor imperfections.
 
 
-For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).

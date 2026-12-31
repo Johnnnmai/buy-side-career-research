@@ -170,4 +170,4 @@ Have you proofread for typos, formatting inconsistencies, and decimal errors?
 Would a PM reading this for the first time be able to understand your thesis in under 5 minutes?
 
 
-For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).

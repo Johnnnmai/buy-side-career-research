@@ -74,4 +74,4 @@ Absolutely. "Pass" is a valid recommendation, and sometimes the right one. If yo
 
 - Case study structure template available in the session materials
 - Time management framework for 48-hour and 72-hour cases
-- For a systematic approach to case studies and investment memos, see [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf)
+- For a systematic approach to case studies and investment memos, see [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M)

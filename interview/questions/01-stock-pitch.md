@@ -148,4 +148,4 @@ Crumbling under Q&A. Some candidates deliver polished pitches but fall apart whe
 
 For 50+ real stock pitch examples from hedge fund interviews, see The 0 to 1 Hedge Fund Interview Playbook.
 
-For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).
