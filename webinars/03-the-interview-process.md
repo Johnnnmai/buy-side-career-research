@@ -64,4 +64,4 @@ This is a test, and it is a good sign. They want to see how you handle pushback.
 
 - Stock pitch template and evaluation rubric available in the session materials
 - Modeling test practice files from past sessions
-- For a complete interview preparation system with real examples, see [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf)
+- For a complete interview preparation system with real examples, see [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M)

@@ -158,4 +158,4 @@ Treating macro as a separate exercise from stock picking. The point of understan
 Failing to update views. Some candidates form a macro view and stick with it regardless of new data. This is not conviction -- it is stubbornness. The best investors update their views as new information arrives while maintaining a consistent analytical framework. "I initially expected rate cuts in Q3, but the stronger-than-expected labor data has pushed my timeline to Q1 of next year" shows intellectual flexibility.
 
 
-For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).

@@ -144,4 +144,4 @@ Beta. The sensitivity of the portfolio to market movements. A beta of 0.3 means 
 Gross and net exposure. Gross equals longs plus shorts divided by NAV. Net equals longs minus shorts divided by NAV. A fund running 160.0% gross and 40.0% net has 100.0% in longs and 60.0% in shorts. These are the most basic and most frequently discussed risk metrics in hedge fund conversations.
 
 
-For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf).
+For a structured deep-dive with real hedge fund interview examples, check out [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M).

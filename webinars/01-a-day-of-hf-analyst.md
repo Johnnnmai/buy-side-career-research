@@ -59,4 +59,4 @@ Overthinking the model and underthinking the thesis. I have seen analysts spend 
 
 - Howard Marks, "The Most Important Thing" (for developing second-level thinking habits)
 - Aswath Damodaran, NYU Stern valuation resources (for modeling fundamentals)
-- For a structured interview prep framework, see [The 0 to 1 Hedge Fund Interview Playbook](https://valenx.org/books/hf)
+- For a structured interview prep framework, see [The 0 to 1 Hedge Fund Interview Playbook](https://www.amazon.com/dp/B0H2G1W19M)
